@@ -1,12 +1,1 @@
-{
- "sent": {},
- "last_ts": 1798530150,
- "primary_age_min": 467.2,
- "checked": "2026-12-29 07:42:13",
- "price": 3616.53,
- "source": "Equiti",
- "hi": 3620.63,
- "lo": 3601.23,
- "events": 0,
- "ran": "2026-12-29 07:42:39"
-}
+{"sent": {}, "last_ts": 1798530150, "primary_age_min": 3.7, "checked": "2026-12-29 15:58:38", "price": 3616.53, "source": "Equiti", "hi": 3620.63, "lo": 3601.23, "events": 0, "ran": "2026-12-29 07:42:39"}
